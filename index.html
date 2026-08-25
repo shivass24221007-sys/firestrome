@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIRESTORM — Battle Royale</title>
+  <link rel="stylesheet" href="src/styles.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="menu" class="screen">
+    <div class="panel">
+      <div class="eyebrow">BATTLE ROYALE // PROTOTYPE 0.1</div>
+      <h1>FIRESTORM</h1>
+      <p>DROP IN. LOOT UP. SURVIVE THE STORM.</p>
+      <button id="deploy">DEPLOY</button>
+      <div class="controls">
+        <span><b>WASD</b> Move</span>
+        <span><b>Mouse</b> Aim</span>
+        <span><b>Click</b> Fire</span>
+        <span><b>R</b> Reload</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="result" class="screen hidden">
+    <div class="panel">
+      <div class="eyebrow">MATCH COMPLETE</div>
+      <h2 id="resultTitle">VICTORY</h2>
+      <p id="resultText"></p>
+      <button id="again">REDEPLOY</button>
+    </div>
+  </div>
+
+  <script type="module" src="src/main.js"></script>
+</body>
+</html>
